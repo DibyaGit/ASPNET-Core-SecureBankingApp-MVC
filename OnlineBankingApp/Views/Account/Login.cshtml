@@ -1,0 +1,21 @@
+﻿@{
+    ViewData["Title"] = "Login";
+}
+
+<div style="max-width: 400px; margin: 50px auto; text-align: center;">
+    <h2>Welcome to the Bank</h2>
+    <p>Please enter your name to log in.</p>
+
+    <form method="post" action="/Account/Login">
+        
+        <div style="margin-bottom: 15px;">
+            <label for="username">Username:</label>
+            <br />
+            <input type="text" id="username" name="username" required style="padding: 5px; width: 100%;" />
+        </div>
+
+        <button type="submit" style="padding: 10px 20px; background-color: #007bff; color: white; border: none; cursor: pointer;">
+            Log In
+        </button>
+    </form>
+</div>

@@ -1,0 +1,25 @@
+﻿@model List<OnlineBankingApp.Models.Account>
+
+<h1>Bank Accounts</h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Username</th>
+            <th>Role</th>
+            <th>Balance</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var account in Model)
+        {
+            <tr>
+                <td>@account.Id</td>
+                <td>@account.Username</td>
+                <td>@account.Role</td>
+                <td>$@account.Balance</td>
+            </tr>
+        }
+    </tbody>
+</table>
